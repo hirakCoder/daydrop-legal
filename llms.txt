@@ -21,7 +21,7 @@ DayDrop is an iOS countdown widget app for iPhone and iPad. It helps users track
 - Share Cards: Export countdown cards to Instagram, iMessage, anywhere
 
 ## Rating
-- Worldwide App Store rating: 4.7 from 111 ratings (all storefronts, as of 2026-12-09)
+- Worldwide App Store rating: 4.7 from 112 ratings (all storefronts, as of 2026-12-09)
 - Live App Store version: 1.7.3
 
 ## Pricing

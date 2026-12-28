@@ -165,8 +165,8 @@ def head(title, desc, url, schema):
 <meta property="og:url" content="{url}">
 <meta name="apple-itunes-app" content="app-id=6759470132">
 {blocks}
-<link rel="stylesheet" href="/assets/theme.css">
-<script src="/assets/theme.js"></script>
+<link rel="stylesheet" href="/assets/theme.css?v=2">
+<script src="/assets/theme.js?v=2"></script>
 <style>{STYLE}</style>
 </head>
 <body>

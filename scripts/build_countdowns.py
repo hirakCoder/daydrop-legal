@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "days-until"
 SITE = "https://daydrop.beatroot.dev"
-UPDATED = "2026-11-09"
+UPDATED = "2026-12-27"
 BEACON = "571adcf922b646e7af20f34c676c4c9b"
 
 # Pages (have their own URL). Dates are fixed-calendar holidays; weekdays computed below.
@@ -48,20 +48,20 @@ EVENTS = [
     {
         "slug": "christmas",
         "name": "Christmas",
-        "year": 2026,
-        "date": dt.date(2026, 12, 25),
-        "next": dt.date(2027, 12, 25),
+        "year": 2027,
+        "date": dt.date(2027, 12, 25),
+        "next": dt.date(2028, 12, 25),
         "regions": "us canada europe oceania south-asia east-asia other",
         "emoji": "🎄",
-        "intro": "Christmas Day is always December 25. In 2026 it falls on a Friday, which makes Christmas "
-                 "Eve a Thursday and gives many people a long weekend straight after.",
+        "intro": "Christmas Day is always December 25. In 2027 it falls on a Saturday, which makes Christmas "
+                 "Eve a Friday, so the whole celebration sits on a weekend.",
         "notes": [
             "“Sleeps until Christmas” is the same as the days left counted from tonight, which is what the counter shows on the fine line.",
-            "If you count down to Christmas Eve instead, that is Thursday, December 24, 2026.",
+            "If you count down to Christmas Eve instead, that is Friday, December 24, 2027.",
         ],
         "faq": [
-            ("What day of the week is Christmas 2026?", "Christmas Day 2026 is Friday, December 25, 2026."),
-            ("How many days until Christmas 2026?", "The counter at the top of this page shows the live number of days, hours and minutes in your own time zone, counted to the start of December 25, 2026."),
+            ("What day of the week is Christmas 2027?", "Christmas Day 2027 is Saturday, December 25, 2027."),
+            ("How many days until Christmas 2027?", "The counter at the top of this page shows the live number of days, hours and minutes in your own time zone, counted to the start of December 25, 2027."),
             ("How many sleeps until Christmas?", "The same as the days left, counted from tonight. The fine print under the counter shows it."),
             ("Can I put a Christmas countdown on my iPhone Lock Screen?", "Yes. DayDrop puts a Christmas countdown on the Lock Screen, Home Screen and Dynamic Island. Our step-by-step guide is linked below."),
         ],
@@ -95,11 +95,13 @@ EVENTS = [
 # 2027 on 2026-11-09 after the 2026 festival passed: Diwali (Lakshmi Puja) Fri Oct 29 2027 — panchang
 # listings for Delhi and Pune (dekhopanchang.com, daanyam.in); Thanksgiving US = 4th Thursday of Nov;
 # Hanukkah begins at sundown Dec 4 2026 — Hebcal via Farmers' Almanac; Lunar New Year Feb 6 2027 —
-# China Highlights / RMG; Easter (Western) Mar 28 2027 — Almanac / Wikipedia; Valentine's fixed Feb 14.
+# China Highlights / RMG. Rolled on 2026-12-27 after the 2026 dates passed: Christmas page to 2027;
+# Thanksgiving to Nov 25 2027 (4th Thursday, computed); Hanukkah to sundown Dec 24 2027 (25 Kislev 5788 =
+# Dec 25 2027, computed with the ICU Hebrew calendar). Easter (Western) Mar 28 2027 — Almanac / Wikipedia; Valentine's fixed Feb 14.
 HUB_ONLY = [
     ("Diwali", dt.date(2027, 10, 29), "south-asia canada us europe", "🪔", "Lakshmi Puja night; the five-day festival runs Oct 27–31, 2027."),
-    ("Thanksgiving (US)", dt.date(2026, 11, 26), "us", "🦃", "Always the fourth Thursday of November."),
-    ("Hanukkah", dt.date(2026, 12, 4), "us canada europe other", "🕎", "Begins at sundown on Friday, December 4 and ends December 12, 2026."),
+    ("Thanksgiving (US)", dt.date(2027, 11, 25), "us", "🦃", "Always the fourth Thursday of November."),
+    ("Hanukkah", dt.date(2027, 12, 24), "us canada europe other", "🕎", "Begins at sundown on Friday, December 24, 2027 and ends January 1, 2028."),
     ("Lunar New Year", dt.date(2027, 2, 6), "east-asia canada us oceania", "🧧", "Year of the Goat begins; New Year’s Eve is February 5."),
     ("Valentine’s Day", dt.date(2027, 2, 14), "us canada europe oceania other", "💌", "Always February 14; a Sunday in 2027."),
     ("Easter", dt.date(2027, 3, 28), "us canada europe oceania", "🐣", "Western Easter Sunday; Orthodox Easter is May 2, 2027."),

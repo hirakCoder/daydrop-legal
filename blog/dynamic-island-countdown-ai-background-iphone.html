@@ -18,32 +18,34 @@
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How to Put a Countdown in the Dynamic Island with an AI-Generated Background", "description": "Create a countdown in DayDrop, generate an AI background from a text description, and run it as a Live Activity in the iPhone Dynamic Island.", "totalTime": "PT3M", "step": [{"@type": "HowToStep", "name": "Create the countdown", "text": "Download DayDrop from the App Store, tap +, name the event, pick a category and set the date. Turn on Specific time if the hour matters."}, {"@type": "HowToStep", "name": "Generate the AI background", "text": "In the event's AI Background section, describe a mood in the AI Mood box or leave it blank for Auto, then tap Generate. DayDrop creates the image in a few seconds and uses it everywhere the event appears."}, {"@type": "HowToStep", "name": "Send it to the Dynamic Island", "text": "Open the event and tap Go Live. The countdown appears in the Dynamic Island as a compact pill; long-press to expand it to the full countdown with a progress ring. Tap End Live to stop."}]}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which iPhones have the Dynamic Island?", "acceptedAnswer": {"@type": "Answer", "text": "iPhone 14 Pro and Pro Max, and every iPhone 15, 16 and 17 model. On other iPhones running iOS 18 or later, DayDrop's countdown still appears as a Live Activity on the Lock Screen."}}, {"@type": "Question", "name": "Why did my countdown disappear from the Dynamic Island?", "acceptedAnswer": {"@type": "Answer", "text": "iOS automatically ends Live Activities after roughly eight hours. Open the event in DayDrop and tap Go Live again. Widgets don't have this limit."}}, {"@type": "Question", "name": "Does the Dynamic Island countdown update in real time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The expanded view counts days, hours, minutes and seconds live, and a progress ring fills as the date approaches. The compact pill shows the days remaining."}}, {"@type": "Question", "name": "Can I use my own photo instead of an AI image?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Any photo from your library works as the background on the free plan. AI generation is a DayDrop Premium feature."}}, {"@type": "Question", "name": "Can I run more than one countdown in the Dynamic Island?", "acceptedAnswer": {"@type": "Answer", "text": "One at a time. For several events side by side, use the Medium or Large multi-event widget on the Home Screen."}}]}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Countdown in the Dynamic Island with an AI-Generated Background (iPhone Guide)", "datePublished": "2026-09-30", "dateModified": "2026-09-30", "author": {"@type": "Person", "name": "Hirak Banerjee"}, "publisher": {"@type": "Organization", "name": "DayDrop"}, "image": "https://daydrop.beatroot.dev/assets/f_island_og.webp?v=2", "mainEntityOfPage": "https://daydrop.beatroot.dev/blog/dynamic-island-countdown-ai-background-iphone.html"}</script>
-    <style>
+    <link rel="stylesheet" href="/assets/theme.css">
+<script src="/assets/theme.js"></script>
+<style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
-            background: #FBFBF9; color: #1D1D1F; line-height: 1.7;
+            background: var(--bg); color: var(--t1); line-height: 1.7;
             -webkit-font-smoothing: antialiased;
         }
         .article { max-width: 720px; margin: 0 auto; padding: 88px 24px 60px; }
-        .back { color: #0063D6; text-decoration: none; font-size: 15px; display: inline-block; margin-bottom: 36px; }
+        .back { color: var(--lk); text-decoration: none; font-size: 15px; display: inline-block; margin-bottom: 36px; }
         h1 { font-size: clamp(28px, 5vw, 40px); font-weight: 650; letter-spacing: -0.025em; margin-bottom: 16px; line-height: 1.15; text-wrap: balance; }
-        .meta { color: #71717A; font-size: 14px; margin-bottom: 40px; }
+        .meta { color: var(--t3); font-size: 14px; margin-bottom: 40px; }
         h2 { font-size: 24px; font-weight: 650; letter-spacing: -0.015em; margin: 44px 0 16px; }
         h3 { font-size: 19px; font-weight: 600; letter-spacing: -0.01em; margin: 32px 0 12px; }
-        p { font-size: 17px; color: #3E3E43; margin-bottom: 16px; }
-        ol, ul { margin: 0 0 16px 24px; color: #3E3E43; }
+        p { font-size: 17px; color: var(--t2); margin-bottom: 16px; }
+        ol, ul { margin: 0 0 16px 24px; color: var(--t2); }
         li { margin-bottom: 8px; font-size: 16px; }
-        a { color: #0063D6; }
-        .step { border: 1px solid #E5E5E1; background: #fff; padding: 20px 24px; border-radius: 16px; margin: 16px 0; }
-        .step-num { color: #71717A; font-weight: 600; font-size: 12px; letter-spacing: 0.1em; margin-bottom: 8px; }
-        .cta-box { border: 1px solid #E5E5E1; background: #F4F4F1; padding: 28px 24px; border-radius: 16px; text-align: center; margin: 40px 0; }
+        a { color: var(--lk); }
+        .step { border: 1px solid var(--ln); background: var(--card); padding: 20px 24px; border-radius: 16px; margin: 16px 0; }
+        .step-num { color: var(--t3); font-weight: 600; font-size: 12px; letter-spacing: 0.1em; margin-bottom: 8px; }
+        .cta-box { border: 1px solid var(--ln); background: var(--sf); padding: 28px 24px; border-radius: 16px; text-align: center; margin: 40px 0; }
         .cta-box a { background: #0A7AFF; color: #fff; padding: 12px 28px; border-radius: 100px; text-decoration: none; font-weight: 500; display: inline-block; margin-top: 12px; }
         .shot { display: block; width: min(320px, 78%); height: auto; margin: 28px auto 8px; filter: drop-shadow(0 18px 40px rgba(0,0,0,0.18)); }
         .shot.wide { width: min(640px, 100%); filter: none; border-radius: 18px; }
-        .caption { text-align: center; color: #71717A; font-size: 13.5px; margin-bottom: 28px; }
-        .footer-blog { text-align: center; padding: 40px 0; border-top: 1px solid #E5E5E1; margin-top: 60px; }
-        .footer-blog a { color: #71717A; text-decoration: none; margin: 0 16px; font-size: 14px; }
+        .caption { text-align: center; color: var(--t3); font-size: 13.5px; margin-bottom: 28px; }
+        .footer-blog { text-align: center; padding: 40px 0; border-top: 1px solid var(--ln); margin-top: 60px; }
+        .footer-blog a { color: var(--t3); text-decoration: none; margin: 0 16px; font-size: 14px; }
     </style>
 </head>
 <body>
@@ -114,7 +116,7 @@
 
     <div class="cta-box">
         <p style="font-size: 18px; font-weight: 600;">Three minutes from download to Dynamic Island.</p>
-        <p style="color: #71717A;">Free to start. No account. Premium trial for the AI and Live Activity features.</p>
+        <p style="color: var(--t3);">Free to start. No account. Premium trial for the AI and Live Activity features.</p>
         <a href="/get">Download DayDrop</a>
     </div>
 
@@ -142,7 +144,7 @@
     <a href="/blog/best-countdown-apps-2026.html">Best Countdown Apps</a>
     <a href="/privacy.html">Privacy</a>
     <a href="/support.html">Support</a>
-    <p style="color: #71717A; font-size: 13px; margin-top: 16px;">&copy; 2026 DayDrop</p>
+    <p style="color: var(--t3); font-size: 13px; margin-top: 16px;">&copy; 2026 DayDrop</p>
 </div>
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "571adcf922b646e7af20f34c676c4c9b"}'></script><!-- End Cloudflare Web Analytics -->

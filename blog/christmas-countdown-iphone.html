@@ -48,31 +48,33 @@
     }
     </script>
 
-    <style>
+    <link rel="stylesheet" href="/assets/theme.css">
+<script src="/assets/theme.js"></script>
+<style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
-            background: #FBFBF9; color: #1D1D1F; line-height: 1.7;
+            background: var(--bg); color: var(--t1); line-height: 1.7;
             -webkit-font-smoothing: antialiased;
         }
         .article { max-width: 720px; margin: 0 auto; padding: 88px 24px 60px; }
-        .back { color: #0063D6; text-decoration: none; font-size: 15px; display: inline-block; margin-bottom: 36px; }
+        .back { color: var(--lk); text-decoration: none; font-size: 15px; display: inline-block; margin-bottom: 36px; }
         h1 { font-size: clamp(28px, 5vw, 40px); font-weight: 650; letter-spacing: -0.025em; margin-bottom: 16px; line-height: 1.15; text-wrap: balance; }
-        .meta { color: #71717A; font-size: 14px; margin-bottom: 40px; }
+        .meta { color: var(--t3); font-size: 14px; margin-bottom: 40px; }
         h2 { font-size: 24px; font-weight: 650; letter-spacing: -0.015em; margin: 44px 0 16px; }
         h3 { font-size: 19px; font-weight: 600; letter-spacing: -0.01em; margin: 32px 0 12px; }
-        p { font-size: 17px; color: #3E3E43; margin-bottom: 16px; }
-        ol, ul { margin: 0 0 16px 24px; color: #3E3E43; }
+        p { font-size: 17px; color: var(--t2); margin-bottom: 16px; }
+        ol, ul { margin: 0 0 16px 24px; color: var(--t2); }
         li { margin-bottom: 8px; font-size: 16px; }
-        a { color: #0063D6; }
-        .step { border: 1px solid #E5E5E1; background: #fff; padding: 20px 24px; border-radius: 16px; margin: 16px 0; }
-        .step-num { color: #71717A; font-weight: 600; font-size: 12px; letter-spacing: 0.1em; margin-bottom: 8px; }
-        .cta-box { border: 1px solid #E5E5E1; background: #F4F4F1; padding: 28px 24px; border-radius: 16px; text-align: center; margin: 40px 0; }
+        a { color: var(--lk); }
+        .step { border: 1px solid var(--ln); background: var(--card); padding: 20px 24px; border-radius: 16px; margin: 16px 0; }
+        .step-num { color: var(--t3); font-weight: 600; font-size: 12px; letter-spacing: 0.1em; margin-bottom: 8px; }
+        .cta-box { border: 1px solid var(--ln); background: var(--sf); padding: 28px 24px; border-radius: 16px; text-align: center; margin: 40px 0; }
         .cta-box a { background: #0A7AFF; color: #fff; padding: 12px 28px; border-radius: 100px; text-decoration: none; font-weight: 500; display: inline-block; margin-top: 12px; }
         .shot { display: block; width: min(320px, 78%); height: auto; margin: 28px auto 8px; filter: drop-shadow(0 18px 40px rgba(0,0,0,0.18)); }
-        .caption { text-align: center; color: #71717A; font-size: 13.5px; margin-bottom: 28px; }
-        .footer-blog { text-align: center; padding: 40px 0; border-top: 1px solid #E5E5E1; margin-top: 60px; }
-        .footer-blog a { color: #71717A; text-decoration: none; margin: 0 16px; font-size: 14px; }
+        .caption { text-align: center; color: var(--t3); font-size: 13.5px; margin-bottom: 28px; }
+        .footer-blog { text-align: center; padding: 40px 0; border-top: 1px solid var(--ln); margin-top: 60px; }
+        .footer-blog a { color: var(--t3); text-decoration: none; margin: 0 16px; font-size: 14px; }
     </style>
 </head>
 <body>
@@ -88,10 +90,10 @@
 
     <p>This guide sets up all four with <a href="/get">DayDrop</a> in about two minutes. Every screenshot below is a real, unedited iPhone capture. Works on <strong>iOS 18 and iOS 26</strong>.</p>
 
-    <div style="border:1px solid #E5E5E1;background:#fff;border-radius:16px;padding:20px 24px;margin:0 0 28px;text-align:center">
-        <div style="font-size:14px;color:#71717A;letter-spacing:.06em;text-transform:uppercase">Days until Christmas 2027</div>
+    <div style="border:1px solid var(--ln);background:var(--card);border-radius:16px;padding:20px 24px;margin:0 0 28px;text-align:center">
+        <div style="font-size:14px;color:var(--t3);letter-spacing:.06em;text-transform:uppercase">Days until Christmas 2027</div>
         <div id="xmas-days" style="font-size:56px;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:6px 0">363</div>
-        <div id="xmas-note" style="font-size:14px;color:#71717A">as of December 27, 2026 &middot; counting to Saturday, December 25, 2027</div>
+        <div id="xmas-note" style="font-size:14px;color:var(--t3)">as of December 27, 2026 &middot; counting to Saturday, December 25, 2027</div>
     </div>
     <script>
     (function(){
@@ -166,7 +168,7 @@
 
     <div class="cta-box">
         <p style="font-size: 18px; font-weight: 600;">111 days is shorter than it sounds.</p>
-        <p style="color: #71717A;">Free download. No account. Set up in two minutes.</p>
+        <p style="color: var(--t3);">Free download. No account. Set up in two minutes.</p>
         <a href="/get">Download DayDrop</a>
     </div>
 
@@ -206,7 +208,7 @@
     <a href="/blog/best-countdown-apps-2026.html">Best Countdown Apps</a>
     <a href="/privacy.html">Privacy</a>
     <a href="/support.html">Support</a>
-    <p style="color: #71717A; font-size: 13px; margin-top: 16px;">&copy; 2026 DayDrop</p>
+    <p style="color: var(--t3); font-size: 13px; margin-top: 16px;">&copy; 2026 DayDrop</p>
 </div>
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "571adcf922b646e7af20f34c676c4c9b"}'></script><!-- End Cloudflare Web Analytics -->

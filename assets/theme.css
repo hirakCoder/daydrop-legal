@@ -1,0 +1,27 @@
+/* Day and night. Night is the default. Every photo has a night colour (--tint, deep) and a day
+   colour (--light, pale), so the whole page follows the picture. Flat colour only: no glows, no gradients. */
+:root { --tint:#0B4A4F; --light:#FFE3A3; color-scheme:dark;
+  --bg:#092B2F; --bg:color-mix(in srgb, var(--tint) 46%, #07090B);
+  --hero:var(--tint); --heroink:#fff; --herosoft:rgba(255,255,255,.88); --btn:var(--light); --btnink:var(--tint); --mark:var(--light);
+  --t1:#F6F4EE; --t2:#D8DADA; --t3:#AEB6B7; --ln:rgba(255,255,255,.17); --sf:rgba(255,255,255,.07); --card:rgba(255,255,255,.05); --lk:var(--light); --bar:#0B1719; --bar:color-mix(in srgb, var(--tint) 30%, #07090B); }
+:root[data-theme=light] { color-scheme:light;
+  --bg:#fff; --hero:#FFF1CF; --hero:color-mix(in srgb, var(--light) 52%, #fff); --heroink:var(--tint); --herosoft:var(--tint); --btn:var(--tint); --btnink:#fff; --mark:var(--tint);
+  --t1:#17181C; --t2:#3C3E46; --t3:#5F626B; --ln:#E3E4E8; --sf:#F4F4F1; --card:#fff; --lk:#1D56C9; --bar:#fff; }
+html { background:var(--bg); }
+
+/* the switch: the sun sets, the moon rises */
+.sky { position:relative; width:44px; height:44px; border:0; border-radius:50%; background:none; color:var(--heroink); cursor:pointer; flex:none; overflow:hidden; -webkit-tap-highlight-color:transparent; }
+.sky:hover { background:rgba(128,128,128,.18); }
+.sky svg { position:absolute; left:10px; top:10px; width:24px; height:24px; fill:currentColor; transition:transform .6s cubic-bezier(.3,1.2,.4,1); }
+.sky .sun { transform:translateY(38px); } .sky .moon { transform:none; }
+[data-theme=light] .sky .sun { transform:none; } [data-theme=light] .sky .moon { transform:translateY(-38px); }
+.sky.float { position:absolute; top:14px; right:14px; color:var(--t1); }
+
+/* night slides down over the day, and lifts off it again */
+::view-transition-old(root), ::view-transition-new(root) { animation:none; mix-blend-mode:normal; }
+.to-dark::view-transition-new(root) { animation:nightfall .75s cubic-bezier(.6,0,.2,1) both; z-index:2; }
+.to-light::view-transition-old(root) { animation:nightfall .75s cubic-bezier(.6,0,.2,1) reverse both; z-index:2; }
+.to-light::view-transition-new(root) { z-index:1; }
+.to-dark *:not(.sky *), .to-light *:not(.sky *) { transition:none !important; }
+@keyframes nightfall { from { clip-path:inset(0 0 100% 0); } to { clip-path:inset(0); } }
+@media (prefers-reduced-motion:reduce) { .sky svg { transition:none; } ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation:none !important; } }

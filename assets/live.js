@@ -1,4 +1,4 @@
-/* The live countdown on the homepage and /countdown/. No storage, no requests.
+/* The live countdown on the homepage and /countdown/. Nothing is stored or sent.
    A shared countdown lives entirely after the # in its link, so it never reaches a server:
    #n=<name>&d=YYYY-MM-DD&p=<photo>&c=<day it was made>, or u=<epoch ms> instead of d when an exact time was set. */
 (function () {
@@ -84,6 +84,7 @@
     };
     img.src = url;
     $('icon').innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + ICONS[c[5]] + '"/></svg>';
+    if (window.ddBar) ddBar();
     var b = document.querySelectorAll('.pics button');
     for (var i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', String(b[i].dataset.p === state.p));
   }

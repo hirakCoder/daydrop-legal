@@ -47,29 +47,31 @@
     }
     </script>
 
-    <style>
+    <link rel="stylesheet" href="/assets/theme.css">
+<script src="/assets/theme.js"></script>
+<style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
-            background: #FBFBF9; color: #1D1D1F; line-height: 1.7;
+            background: var(--bg); color: var(--t1); line-height: 1.7;
             -webkit-font-smoothing: antialiased;
         }
         .article { max-width: 720px; margin: 0 auto; padding: 88px 24px 60px; }
-        .back { color: #0063D6; text-decoration: none; font-size: 15px; display: inline-block; margin-bottom: 36px; }
+        .back { color: var(--lk); text-decoration: none; font-size: 15px; display: inline-block; margin-bottom: 36px; }
         h1 { font-size: clamp(28px, 5vw, 40px); font-weight: 650; letter-spacing: -0.025em; margin-bottom: 16px; line-height: 1.15; text-wrap: balance; }
-        .meta { color: #71717A; font-size: 14px; margin-bottom: 40px; }
+        .meta { color: var(--t3); font-size: 14px; margin-bottom: 40px; }
         h2 { font-size: 24px; font-weight: 650; letter-spacing: -0.015em; margin: 44px 0 16px; }
         h3 { font-size: 19px; font-weight: 600; letter-spacing: -0.01em; margin: 32px 0 12px; }
-        p { font-size: 17px; color: #3E3E43; margin-bottom: 16px; }
-        ol, ul { margin: 0 0 16px 24px; color: #3E3E43; }
+        p { font-size: 17px; color: var(--t2); margin-bottom: 16px; }
+        ol, ul { margin: 0 0 16px 24px; color: var(--t2); }
         li { margin-bottom: 8px; font-size: 16px; }
-        a { color: #0063D6; }
-        .step { border: 1px solid #E5E5E1; background: #fff; padding: 20px 24px; border-radius: 16px; margin: 16px 0; }
-        .step-num { color: #71717A; font-weight: 600; font-size: 12px; letter-spacing: 0.1em; margin-bottom: 8px; }
-        .cta-box { border: 1px solid #E5E5E1; background: #F4F4F1; padding: 28px 24px; border-radius: 16px; text-align: center; margin: 40px 0; }
+        a { color: var(--lk); }
+        .step { border: 1px solid var(--ln); background: var(--card); padding: 20px 24px; border-radius: 16px; margin: 16px 0; }
+        .step-num { color: var(--t3); font-weight: 600; font-size: 12px; letter-spacing: 0.1em; margin-bottom: 8px; }
+        .cta-box { border: 1px solid var(--ln); background: var(--sf); padding: 28px 24px; border-radius: 16px; text-align: center; margin: 40px 0; }
         .cta-box a { background: #0A7AFF; color: #fff; padding: 12px 28px; border-radius: 100px; text-decoration: none; font-weight: 500; display: inline-block; margin-top: 12px; }
-        .footer-blog { text-align: center; padding: 40px 0; border-top: 1px solid #E5E5E1; margin-top: 60px; }
-        .footer-blog a { color: #71717A; text-decoration: none; margin: 0 16px; font-size: 14px; }
+        .footer-blog { text-align: center; padding: 40px 0; border-top: 1px solid var(--ln); margin-top: 60px; }
+        .footer-blog a { color: var(--t3); text-decoration: none; margin: 0 16px; font-size: 14px; }
     </style>
 </head>
 <body>
@@ -84,7 +86,7 @@
 
     <p>This guide works with <strong>iOS 18, iOS 26</strong>, and later versions.</p>
 
-    <div style="border-left:3px solid #0A7AFF;background:#fff;padding:16px 20px;border-radius:0 12px 12px 0;margin:0 0 28px">
+    <div style="border-left:3px solid #0A7AFF;background:var(--card);padding:16px 20px;border-radius:0 12px 12px 0;margin:0 0 28px">
         <p style="margin-bottom:8px"><strong>Short answer:</strong> iOS has no built-in countdown widget (Clock, Calendar and Reminders don't count down to a date you pick), so install a countdown app, create the event, then long-press the Home Screen &rarr; Edit &rarr; Add Widget and pick the app. The same event can go on the Lock Screen (circular, rectangular or inline), in StandBy, in Control Center, and as a live Dynamic Island countdown.</p>
     </div>
 
@@ -158,12 +160,12 @@
     <h2>Which surface for which moment</h2>
     <div style="overflow-x:auto;margin:24px 0">
     <table style="width:100%;border-collapse:collapse;font-size:15px">
-        <tr><th style="text-align:left;padding:10px;border-bottom:1px solid #E5E5E1;background:#F4F4F1">Surface</th><th style="text-align:left;padding:10px;border-bottom:1px solid #E5E5E1;background:#F4F4F1">Shows</th><th style="text-align:left;padding:10px;border-bottom:1px solid #E5E5E1;background:#F4F4F1">Updates</th><th style="text-align:left;padding:10px;border-bottom:1px solid #E5E5E1;background:#F4F4F1">Free in DayDrop?</th></tr>
-        <tr><td style="padding:10px;border-bottom:1px solid #E5E5E1">Home Screen widget</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Days (or weeks/months), name, background; multi-event list in Medium/Large</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Daily; live H:MM:SS in the final 24 hours of a timed event</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Small and Medium yes; Large and ExtraLarge Premium</td></tr>
-        <tr><td style="padding:10px;border-bottom:1px solid #E5E5E1">Lock Screen widget</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Days in a circular gauge, rectangle with name, or inline text above the clock</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Daily</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Premium</td></tr>
-        <tr><td style="padding:10px;border-bottom:1px solid #E5E5E1">StandBy</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">The Small widget, full-screen on a charger</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Daily</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Yes</td></tr>
-        <tr><td style="padding:10px;border-bottom:1px solid #E5E5E1">Dynamic Island / Live Activity</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Days with a progress ring; hours, minutes, seconds in the final day</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Live</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Premium</td></tr>
-        <tr><td style="padding:10px;border-bottom:1px solid #E5E5E1">Control Center</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Next countdown with days left; one tap opens the app</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Daily</td><td style="padding:10px;border-bottom:1px solid #E5E5E1">Yes</td></tr>
+        <tr><th style="text-align:left;padding:10px;border-bottom:1px solid var(--ln);background:var(--sf)">Surface</th><th style="text-align:left;padding:10px;border-bottom:1px solid var(--ln);background:var(--sf)">Shows</th><th style="text-align:left;padding:10px;border-bottom:1px solid var(--ln);background:var(--sf)">Updates</th><th style="text-align:left;padding:10px;border-bottom:1px solid var(--ln);background:var(--sf)">Free in DayDrop?</th></tr>
+        <tr><td style="padding:10px;border-bottom:1px solid var(--ln)">Home Screen widget</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Days (or weeks/months), name, background; multi-event list in Medium/Large</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Daily; live H:MM:SS in the final 24 hours of a timed event</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Small and Medium yes; Large and ExtraLarge Premium</td></tr>
+        <tr><td style="padding:10px;border-bottom:1px solid var(--ln)">Lock Screen widget</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Days in a circular gauge, rectangle with name, or inline text above the clock</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Daily</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Premium</td></tr>
+        <tr><td style="padding:10px;border-bottom:1px solid var(--ln)">StandBy</td><td style="padding:10px;border-bottom:1px solid var(--ln)">The Small widget, full-screen on a charger</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Daily</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Yes</td></tr>
+        <tr><td style="padding:10px;border-bottom:1px solid var(--ln)">Dynamic Island / Live Activity</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Days with a progress ring; hours, minutes, seconds in the final day</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Live</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Premium</td></tr>
+        <tr><td style="padding:10px;border-bottom:1px solid var(--ln)">Control Center</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Next countdown with days left; one tap opens the app</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Daily</td><td style="padding:10px;border-bottom:1px solid var(--ln)">Yes</td></tr>
     </table>
     </div>
     <p>For the Lock Screen in depth (the three shapes, how many fit, 8 apps compared) see <a href="/blog/countdown-lock-screen-widget-iphone.html">the Lock Screen countdown guide</a>; for a countdown that ticks by the second see <a href="/blog/live-countdown-widget-iphone.html">live countdown widgets vs Live Activities</a>.</p>
@@ -171,41 +173,41 @@
     <h2>Widget Sizes and What They Show</h2>
 
     <table style="width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px;">
-        <tr style="border-bottom: 1px solid #E5E5E1;">
-            <th style="padding: 12px; text-align: left; color: #71717A;">Widget</th>
-            <th style="padding: 12px; text-align: left; color: #71717A;">Shows</th>
-            <th style="padding: 12px; text-align: left; color: #71717A;">Best For</th>
+        <tr style="border-bottom: 1px solid var(--ln);">
+            <th style="padding: 12px; text-align: left; color: var(--t3);">Widget</th>
+            <th style="padding: 12px; text-align: left; color: var(--t3);">Shows</th>
+            <th style="padding: 12px; text-align: left; color: var(--t3);">Best For</th>
         </tr>
-        <tr style="border-bottom: 1px solid #E5E5E1;">
-            <td style="padding: 12px; color: #3E3E43;">Small</td>
-            <td style="padding: 12px; color: #3E3E43;">Days + event name</td>
-            <td style="padding: 12px; color: #3E3E43;">Quick glance</td>
+        <tr style="border-bottom: 1px solid var(--ln);">
+            <td style="padding: 12px; color: var(--t2);">Small</td>
+            <td style="padding: 12px; color: var(--t2);">Days + event name</td>
+            <td style="padding: 12px; color: var(--t2);">Quick glance</td>
         </tr>
-        <tr style="border-bottom: 1px solid #E5E5E1;">
-            <td style="padding: 12px; color: #3E3E43;">Medium</td>
-            <td style="padding: 12px; color: #3E3E43;">Days + name + date + photo</td>
-            <td style="padding: 12px; color: #3E3E43;">Featured event</td>
+        <tr style="border-bottom: 1px solid var(--ln);">
+            <td style="padding: 12px; color: var(--t2);">Medium</td>
+            <td style="padding: 12px; color: var(--t2);">Days + name + date + photo</td>
+            <td style="padding: 12px; color: var(--t2);">Featured event</td>
         </tr>
-        <tr style="border-bottom: 1px solid #E5E5E1;">
-            <td style="padding: 12px; color: #3E3E43;">Large</td>
-            <td style="padding: 12px; color: #3E3E43;">Multiple events</td>
-            <td style="padding: 12px; color: #3E3E43;">Overview of all countdowns</td>
+        <tr style="border-bottom: 1px solid var(--ln);">
+            <td style="padding: 12px; color: var(--t2);">Large</td>
+            <td style="padding: 12px; color: var(--t2);">Multiple events</td>
+            <td style="padding: 12px; color: var(--t2);">Overview of all countdowns</td>
         </tr>
-        <tr style="border-bottom: 1px solid #E5E5E1;">
-            <td style="padding: 12px; color: #3E3E43;">Lock Screen</td>
-            <td style="padding: 12px; color: #3E3E43;">Days remaining</td>
-            <td style="padding: 12px; color: #3E3E43;">Always visible</td>
+        <tr style="border-bottom: 1px solid var(--ln);">
+            <td style="padding: 12px; color: var(--t2);">Lock Screen</td>
+            <td style="padding: 12px; color: var(--t2);">Days remaining</td>
+            <td style="padding: 12px; color: var(--t2);">Always visible</td>
         </tr>
         <tr>
-            <td style="padding: 12px; color: #3E3E43;">StandBy</td>
-            <td style="padding: 12px; color: #3E3E43;">Large countdown</td>
-            <td style="padding: 12px; color: #3E3E43;">Bedside/desk display</td>
+            <td style="padding: 12px; color: var(--t2);">StandBy</td>
+            <td style="padding: 12px; color: var(--t2);">Large countdown</td>
+            <td style="padding: 12px; color: var(--t2);">Bedside/desk display</td>
         </tr>
     </table>
 
     <div class="cta-box">
         <p style="font-size: 18px; font-weight: 600;">Ready to add a countdown widget?</p>
-        <p style="color: #71717A;">Free download. No account required.</p>
+        <p style="color: var(--t3);">Free download. No account required.</p>
         <a href="/get">Download DayDrop</a>
     </div>
 

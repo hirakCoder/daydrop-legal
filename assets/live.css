@@ -75,6 +75,7 @@ h1 { letter-spacing:-.03em; font-size:clamp(34px,5.4vw,62px); line-height:1.02; 
 main section { padding:76px 0; }
 main section + section { border-top:1px solid var(--line); }
 .intro { max-width:36em; color:var(--soft); margin-bottom:34px; }
+.demo { display:grid; grid-template-columns:1fr 300px; gap:70px; align-items:center; } .demo > div { max-width:33em; } .demo video { display:block; width:100%; height:auto; border-radius:38px; background:#111; box-shadow:0 0 0 7px #17181C; }
 .island { background:#000; border-radius:28px; overflow:hidden; display:grid; grid-template-columns:1fr 1.5fr; align-items:center; color:#fff; }
 .island div { padding:28px; } .island p { color:#B9BBC2; font-size:16px; margin-top:6px; }
 .places { display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin-top:34px; }
@@ -113,6 +114,7 @@ footer { padding:28px 0 100px; font-size:15px; color:var(--soft); } footer .in {
   .island { grid-template-columns:1fr; } .island div { padding:22px 22px 6px; }
   .places { grid-template-columns:repeat(3,72%); overflow-x:auto; scroll-snap-type:x mandatory; margin:26px -22px 0; padding:0 22px 8px; gap:18px; }
   .places > div { scroll-snap-align:center; }
+  .demo { grid-template-columns:1fr; gap:30px; } .demo video { width:min(270px,74vw); margin:0 auto; }
   .said3, .two { grid-template-columns:1fr; } .links { columns:1; } td { width:25%; }
   .stick.on { display:flex; }
 }

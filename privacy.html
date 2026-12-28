@@ -40,45 +40,58 @@
 </head>
 <body>
 
+<p><a href="/">DayDrop</a></p>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: April 2026</p>
+<p class="updated">Last updated: December 27, 2026</p>
 
 <div class="summary">
-  <p>DayDrop stores all your data locally on your device. We do not collect, track, or sell any personal information.</p>
+  <p>Your countdowns stay on your device and in your own iCloud. We do not sell your data or show ads. If you use AI backgrounds or stock photos, some text is sent to other companies to make or find the picture, and only after you agree.</p>
 </div>
 
-<h2>Data Storage</h2>
+<h2>What stays with you</h2>
 <ul>
-  <li>All countdown events, images, and preferences are stored locally in your device's app container using SwiftData.</li>
-  <li>Data is shared between the main app and widgets via an App Group container — this stays on-device.</li>
-  <li>No data is transmitted to our servers.</li>
+  <li>Your countdowns, photos, notes and settings are stored on your device. Widgets read them from there.</li>
+  <li>DayDrop syncs your countdowns between your devices through Apple iCloud. They are kept in your private iCloud account, which we cannot access. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+  <li>If you import birthdays, DayDrop reads names and birthdays from your Contacts on your device to create the countdowns. We do not receive your contacts.</li>
+  <li>Reminders are created on your device. There is no push notification server.</li>
 </ul>
 
-<h2>Third-Party AI &amp; Data Sharing</h2>
-<p>DayDrop uses third-party services to generate background images for your countdowns. <strong>Before any data is sent, the app asks for your explicit consent.</strong> You can decline and still use the app — local fallback images are always available.</p>
+<h2>AI backgrounds and stock photos</h2>
+<p><strong>The app asks for your consent before it sends anything for a background image.</strong> You can say no and still use the app, and you can change your choice later in the app's Settings. Requests go through our own server on Cloudflare, which passes them on to these companies:</p>
 
-<h3>Pexels API</h3>
-<p>When you use the curated background image feature, DayDrop sends a <strong>category keyword</strong> (e.g., "travel", "birthday") to the Pexels API to fetch a relevant stock photo. No personal data is sent. See <a href="https://www.pexels.com/privacy-policy/">Pexels Privacy Policy</a>.</p>
+<h3>Anthropic</h3>
+<p>When you generate an AI background, the event category and any mood or description you enter are sent to Anthropic, whose Claude model turns them into a description of a scene. For holiday, travel, fitness and custom events, the <strong>event title</strong> is sent too. For birthday, wedding, school and work events, the title is not sent. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's Privacy Policy</a>.</p>
 
-<h3>Together AI</h3>
-<p>When you use AI image generation, DayDrop sends the <strong>event title</strong> to Together AI to generate a background image. No other personal data is sent. See <a href="https://www.together.ai/privacy">Together AI Privacy Policy</a>.</p>
+<h3>Cloudflare</h3>
+<p>The scene description, and any mood or description you enter, are sent to an image model that runs on Cloudflare. If no scene description could be made, the event title may be used in its place for holiday, travel, fitness and custom events. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>.</p>
+<p>Images were made by Together AI until December 2026. Version 1.7.3 of the app and earlier still name Together AI on the consent screen. It no longer receives these requests.</p>
 
-<h3>Apple StoreKit</h3>
-<p>Premium subscriptions are managed entirely by Apple's App Store. DayDrop does not process or store payment information. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+<h3>Pexels</h3>
+<p>For stock photos, a category keyword (such as "travel") or the words you type in the photo search are sent to Pexels. See <a href="https://www.pexels.com/privacy-policy/">Pexels' Privacy Policy</a>.</p>
 
-<h3>Apple iCloud (CloudKit)</h3>
-<p>DayDrop syncs your countdown data across your devices using Apple's CloudKit infrastructure. This data is stored in your private iCloud account and is governed by <a href="https://www.apple.com/legal/privacy/">Apple's iCloud Privacy Policy</a>. DayDrop cannot access your iCloud data on our servers.</p>
+<h3>Limits on use</h3>
+<p>To prevent abuse, our server counts image requests per IP address each day. Each count is deleted after about 26 hours.</p>
 
-<h2>Notifications</h2>
-<p>DayDrop uses <strong>local notifications only</strong> to remind you about upcoming events. No push notification server is involved. Notification content never leaves your device.</p>
+<h2>Purchases</h2>
+<p>Apple handles all payments. We do not receive your card or billing details.</p>
 
-<h2>Analytics &amp; Crash Reporting</h2>
-<p>DayDrop uses the following services to improve app quality. No personally identifiable information is collected.</p>
+<h2>Usage statistics and error reports</h2>
 <ul>
-  <li><strong>TelemetryDeck</strong> — Anonymous usage analytics (e.g., which features are used, session counts). No device identifiers, IP addresses, or personal data are collected. Data is aggregated and cannot be traced to individual users. See <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Privacy Policy</a>.</li>
-  <li><strong>Sentry</strong> — Crash reporting to help us fix bugs. When the app crashes, a diagnostic report is sent containing the crash stack trace, device model, and OS version. No personal data, event names, or countdown content is included. See <a href="https://sentry.io/privacy/">Sentry Privacy Policy</a>.</li>
+  <li><strong>TelemetryDeck</strong> receives anonymous usage signals, such as which features are used, the category of an event and roughly how far away it is. Event titles, notes and photos are not included. See <a href="https://telemetrydeck.com/privacy/">TelemetryDeck's Privacy Policy</a>.</li>
+  <li><strong>Sentry</strong> receives reports when the app crashes, freezes or hits an error, along with session counts. Reports include technical details such as the device model and iOS version, whether you have Premium, and how many countdowns you have. We do not add event titles, notes or photos to them. See <a href="https://sentry.io/privacy/">Sentry's Privacy Policy</a>.</li>
 </ul>
-<p>DayDrop does <strong>not</strong> include any advertising trackers, fingerprinting, or behavioral profiling.</p>
+<p>DayDrop has no advertising trackers.</p>
+
+<h2>This website</h2>
+<ul>
+  <li><strong>Visits.</strong> We count visits with Cloudflare Web Analytics, which does not use cookies.</li>
+  <li><strong>App Store links.</strong> When you tap one of our download links, we record the time, your country, your browser type and the page you came from. We do not record your IP address in this log. Entries are deleted after 400 days.</li>
+  <li><strong>Shared countdowns.</strong> The name and date in a countdown you make on this site are kept in the link itself, after the # sign. Browsers do not send that part to us. Anyone who has the link can see it.</li>
+  <li><strong>Fonts.</strong> Some browsers load a font from Google's servers, which receive your IP address when that happens. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+</ul>
+
+<h2>Deleting your data</h2>
+<p>Delete a countdown in the app to remove it from your device and iCloud. To remove everything, delete the app, then delete DayDrop's data in your iPhone's iCloud storage settings.</p>
 
 <h2>Children's Privacy</h2>
 <p>DayDrop does not knowingly collect information from children under 13.</p>

@@ -78,4 +78,4 @@ DayDrop is an iOS countdown widget app for iPhone and iPad. It helps users track
 - Built with: SwiftUI, WidgetKit, ActivityKit, SwiftData
 - Requirements: iOS 18.0+, iPadOS 18.0+
 - iCloud sync via CloudKit
-- Privacy: no user data collection, no ads, AI image generation happens via secure API with user consent
+- Privacy: no ads; countdowns stay on the device and in the user's own iCloud; anonymous usage statistics and crash reports; text for AI backgrounds is sent to Anthropic and Cloudflare only with consent (details: https://daydrop.beatroot.dev/privacy.html)

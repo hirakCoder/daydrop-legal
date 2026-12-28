@@ -142,6 +142,15 @@
     s.setAttribute('data-cf-beacon', '{"token": "571adcf922b646e7af20f34c676c4c9b"}'); document.head.appendChild(s);
   }
 
+  // The recording plays only while it is on screen. With reduced motion it waits for a tap instead.
+  var demo = $('demo');
+  if (demo) {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) demo.controls = true;
+    else new IntersectionObserver(function (e) {
+      if (e[0].isIntersecting) { var p = demo.play(); if (p) p.catch(function () { demo.controls = true; }); } else demo.pause();
+    }, { threshold: .35 }).observe(demo);
+  }
+
   var bar = $('stick'), hero = document.querySelector('.get');
   if (bar && hero && 'IntersectionObserver' in window) new IntersectionObserver(function (e) {
     bar.classList.toggle('on', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);

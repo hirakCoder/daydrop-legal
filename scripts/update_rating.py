@@ -97,6 +97,9 @@ def main():
         (r'(id="stat-rating-value">)[\d.]+', rf"\g<1>{avg}"),
         (r'(id="stat-rating-count">)[\d,]+', rf"\g<1>{total}"),
     ])
+    changed |= sub_all(REPO / "countdown" / "index.html", [
+        (r'(id="seen-rating">)[\d.]+', rf"\g<1>{avg}"),
+    ])
     # The live version, wherever the site states it as the CURRENT version. (The comparison note
     # "features verified against vX on <date>" is a dated statement and is left alone.) These sat
     # at 1.7.2 for days after 1.7.3 shipped because only llms.txt was kept in step.

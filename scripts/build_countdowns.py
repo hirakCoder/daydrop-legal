@@ -173,7 +173,8 @@ def head(title, desc, url, schema):
 
 
 def tail():
-    return f"""<div class="footer"><a href="/days-until/">All countdowns</a><a href="/blog/">Guides</a><a href="/">DayDrop</a><a href="/privacy.html">Privacy</a></div>
+    return f"""<p>Counting to something else? <a href="/countdown/">Make your own countdown</a> and send the link. It’s free and needs no sign-up.</p>
+<div class="footer"><a href="/days-until/">All countdowns</a><a href="/blog/">Guides</a><a href="/">DayDrop</a><a href="/privacy.html">Privacy</a></div>
 </div>
 <script src="/days-until/countdown.js" defer></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "{BEACON}"}}'></script><!-- End Cloudflare Web Analytics -->

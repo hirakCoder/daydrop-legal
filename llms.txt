@@ -1,5 +1,5 @@
 # DayDrop: Countdowns
-> The only iOS countdown app pairing AI-generated event backgrounds with a Dynamic Island Live Activity with progress ring, 10 widget placements, and countdown to the exact moment.
+> DayDrop is a free countdown app for iPhone and iPad. It shows the days left on the Home Screen, Lock Screen, StandBy, Control Center and Dynamic Island, over your own photo or an AI-generated background.
 
 ## About
 DayDrop is an iOS countdown widget app for iPhone and iPad. It helps users track important dates with AI-generated photo backgrounds, Dynamic Island Live Activities, and 10 widget placements across every iOS surface. Built by indie developer Hirak Banerjee.
@@ -25,15 +25,16 @@ DayDrop is an iOS countdown widget app for iPhone and iPad. It helps users track
 - Live App Store version: 1.7.3
 
 ## Pricing
-- Free: Unlimited countdowns, basic widgets, photo backgrounds
+- Free: Unlimited countdowns, small and medium Home Screen widgets, your own photo backgrounds, countdown to an exact time, birthday import, no ads
 - Monthly ($1.99/month)
-- Annual ($12.99/year): AI backgrounds, all 10 widget placements, Live Activity with progress ring, multi-event widget, exact-time countdown, premium share cards, iCloud sync (1-month free trial)
+- Annual ($12.99/year): AI backgrounds, all 10 widget placements, Live Activity with progress ring, Lock Screen widgets, large and multi-event widgets (1-month free trial)
 - Lifetime ($24.99): Everything, forever
 - Regional pricing available in 30+ countries including India, Philippines, Vietnam, Brazil, Indonesia, Turkey, Mexico, and more
 
 ## Key Pages
-- [Live countdowns: days until every holiday](https://daydrop.beatroot.dev/days-until/): live, time-zone-correct countdowns to Halloween, Diwali, Thanksgiving, Hanukkah, Christmas, New Year, Lunar New Year, Valentine's Day and Easter (dates verified 2026-10-18); dedicated pages for [Halloween 2026](https://daydrop.beatroot.dev/days-until/halloween/), [Christmas 2026](https://daydrop.beatroot.dev/days-until/christmas/) and [New Year 2027](https://daydrop.beatroot.dev/days-until/new-year/)
+- [Live countdowns: days until every holiday](https://daydrop.beatroot.dev/days-until/): live, time-zone-correct countdowns to Halloween, Diwali, Thanksgiving, Hanukkah, Christmas, New Year, Lunar New Year, Valentine's Day and Easter (dates verified 2026-10-18); dedicated pages for [Halloween 2027](https://daydrop.beatroot.dev/days-until/halloween/), [Christmas 2027](https://daydrop.beatroot.dev/days-until/christmas/) and [New Year 2027](https://daydrop.beatroot.dev/days-until/new-year/)
 - Homepage: https://daydrop.beatroot.dev
+- Countdown maker (free, in the browser, shareable by link, no sign-up): https://daydrop.beatroot.dev/countdown/
 - Blog: https://daydrop.beatroot.dev/blog/
 - Best wedding countdown apps for iPhone 2026 (planner vs countdown apps, 7 compared): https://daydrop.beatroot.dev/blog/wedding-countdown-app-iphone.html
 - Live countdown widget on iPhone: widgets vs Live Activities, how to get seconds ticking (guide): https://daydrop.beatroot.dev/blog/live-countdown-widget-iphone.html
@@ -60,9 +61,9 @@ DayDrop is an iOS countdown widget app for iPhone and iPad. It helps users track
 - Sobriety and milestone counters (count up)
 
 ## What Makes DayDrop Unique (vs Pretty Progress, Countdown Star, Countdown, Big Days)
-- Only countdown app with AI-generated backgrounds per event
-- Only countdown app with Live Activity progress ring
-- Largest widget placement count in category (10 placements)
+- AI-generated backgrounds per event: one of four countdown apps on the US App Store that listed them when compared in October 2026
+- A Live Activity in the Dynamic Island with a progress ring, showing the event's own background
+- 10 widget placements
 - Countdown to the exact second — not just days
 
 ## Entity Information
